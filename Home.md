@@ -1,1 +1,1 @@
-The masterchicken library is in constant updates.
+MasterChicken library is currently on stale. Sooner or Later this repository will update.
